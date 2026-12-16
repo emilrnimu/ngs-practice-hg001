@@ -1,6 +1,13 @@
 # ngs-practice-hg001
 Практика по анализа NGS данных 
-https://github.com/emilrnimu/ngs-practice-hg001/blob/main/Otchet_praktika_NGS_HG001_final_v4.ipynb     Файл переделанный для Notebook
- изначальный файл отчета https://github.com/emilrnimu/ngs-practice-hg001/blob/main/Otchet_praktika_NGS_HG001_final_v4.docx
- пайплайн работы https://github.com/emilrnimu/ngs-practice-hg001/blob/main/2-Copy1.sh
- пайплайн для установки данных https://github.com/emilrnimu/ngs-practice-hg001/blob/main/download_ebi-Copy1.sh
+
+
+## Структура репозитория
+
+### Отчёты
+* **[Итоговый отчёт в формате Word (.docx)](https://github.com)** — основной документ с описанием этапов работы, графиками и интерпретацией результатов.
+* **[Отчёт в формате Jupyter Notebook (.ipynb)](https://github.com)** — версия отчёта, адаптированная для просмотра и выполнения в среде Jupyter.
+
+### Скрипты и пайплайны
+* **[Пайплайн загрузки данных (`download_ebi-Copy1.sh`)](https://github.com)** — скрипт для скачивания исходных данных секвенирования из базы EBI.
+* **[Основной пайплайн анализа (`2-Copy1.sh`)](https://github.com)** — скрипт обработки ридов, выравнивания, контроля качества и поиска вариантов.
