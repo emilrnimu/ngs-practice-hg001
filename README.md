@@ -5,8 +5,8 @@
 ## Структура репозитория
 
 ### Отчёты
-* **[Итоговый отчёт в формате Word [(.docx)](https://github.com)](https://github.com/emilrnimu/ngs-practice-hg001/blob/main/Otchet_praktika_NGS_HG001_final_v4.docx)** — основной документ с описанием этапов работы, графиками и интерпретацией результатов.
-* **[Отчёт в формате Jupyter Notebook (.ipynb)](https://github.com)** — версия отчёта, адаптированная для просмотра и выполнения в среде Jupyter.
+* **[Итоговый отчёт в формате Word [(.docx)](https://github.com)](https://github.com/emilrnimu/ngs-practice-hg001/blob/main/Otchet_praktika_NGS_HG001_final_v4.docx )** — основной документ с описанием этапов работы, графиками и интерпретацией результатов.
+* **[Отчёт в формате Jupyter Notebook (.ipynb)](https://github.com)  https://github.com/emilrnimu/ngs-practice-hg001/blob/main/Otchet_praktika_NGS_HG001_final_v4.ipynb** — версия отчёта, адаптированная для просмотра и выполнения в среде Jupyter.
 
 ### Скрипты и пайплайны
 * **[Пайплайн загрузки данных download_ebi-Copy1.sh** — скрипт для скачивания исходных данных секвенирования из базы EBI.
